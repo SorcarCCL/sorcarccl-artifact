@@ -1,0 +1,31 @@
+{
+  "fam": "F4",
+  "prob": "gnorm_feedback_1",
+  "ov_sim": 6614.0,
+  "ks_sim": 5160.7,
+  "sim_ratio": 1.281609084038987,
+  "ov_rt": 5.2307,
+  "ks_rt": 4.0051,
+  "rt_ratio": 1.306009837457242,
+  "best": 1.051,
+  "med": 1.282,
+  "p": 0.0019,
+  "ci": [
+    1.0324,
+    1.2816
+  ],
+  "code_available": true,
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+  ],
+  "sorcar_median_seed": 100,
+  "overlay_median_seed": 100
+}

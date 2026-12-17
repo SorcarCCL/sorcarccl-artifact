@@ -1,0 +1,47 @@
+
+def grad_clip_3_fn(x, rank, world_size, num_devices,
+                 cores_per_device, xm, torch, num_nodes=1):
+    W = world_size
+    BETA = 2.0
+    s = xm.all_reduce(xm.REDUCE_SUM, x)
+    g = 1.0 + BETA * s.abs().mean()
+    buf = s / g
+    acc = xm.all_reduce(xm.REDUCE_SUM, buf)
+    acc = acc / W
+    A = acc.abs().mean()
+    gr = 1.0 / (1.0 - BETA * A)
+    s = acc * gr
+    g = 1.0 + BETA * s.abs().mean()
+    buf = s / g
+    acc = xm.all_reduce(xm.REDUCE_SUM, buf)
+    acc = acc / W
+    A = acc.abs().mean()
+    gr = 1.0 / (1.0 - BETA * A)
+    s = acc * gr
+    g = 1.0 + BETA * s.abs().mean()
+    buf = s / g
+    acc = xm.all_reduce(xm.REDUCE_SUM, buf)
+    acc = acc / W
+    A = acc.abs().mean()
+    gr = 1.0 / (1.0 - BETA * A)
+    s = acc * gr
+    g = 1.0 + BETA * s.abs().mean()
+    buf = s / g
+    acc = xm.all_reduce(xm.REDUCE_SUM, buf)
+    acc = acc / W
+    A = acc.abs().mean()
+    gr = 1.0 / (1.0 - BETA * A)
+    s = acc * gr
+    g = 1.0 + BETA * s.abs().mean()
+    buf = s / g
+    acc = xm.all_reduce(xm.REDUCE_SUM, buf)
+    acc = acc / W
+    A = acc.abs().mean()
+    gr = 1.0 / (1.0 - BETA * A)
+    s = acc * gr
+    g = 1.0 + BETA * s.abs().mean()
+    buf = s / g
+    acc = xm.all_reduce(xm.REDUCE_SUM, buf)
+    acc = acc / W
+    s = acc
+    return s

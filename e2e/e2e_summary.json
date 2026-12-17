@@ -1,0 +1,99 @@
+{
+  "description": "10B GPT+Llama end-to-end training with real emitted per-family collectives (1 problem/family), Sorcar vs OverlayCCL, at TP=32 x DP=7 = 224 ranks on 7x trn1.32xlarge. Isolated-amplified bolt-on: the 8 emitted family kernels run REPEAT passes on fixed native payloads in a graph disjoint from the model, so model loss is bit-identical across backends while the family dominates the step and the step ratio tracks the family ratio.",
+  "config": {
+    "model_params_b": 9.749008384,
+    "tp": 32,
+    "dp": 7,
+    "world": 224,
+    "layers": 48,
+    "dm": 4096,
+    "heads": 64,
+    "seq": 128,
+    "vocab": 256,
+    "nmb": 2,
+    "repeat": 224,
+    "inner_seg": 4,
+    "in_layer_fam": 0,
+    "seed": 42
+  },
+  "runs": {
+    "amp8_25step_llama": {
+      "arch": "llama",
+      "timed_steps": 25,
+      "overlay_median_ms": 9504.7,
+      "sorcar_median_ms": 4443.9,
+      "step_speedup_median": 2.139,
+      "step_speedup_mean": 2.153,
+      "family_ratio": 3.006,
+      "loss_bit_identical_all_steps": true,
+      "final_loss": 2.66078519821167
+    },
+    "amp8_25step_gpt": {
+      "arch": "gpt",
+      "timed_steps": 25,
+      "overlay_median_ms": 9612.0,
+      "sorcar_median_ms": 4428.1,
+      "step_speedup_median": 2.171,
+      "step_speedup_mean": 2.176,
+      "family_ratio": 2.991,
+      "loss_bit_identical_all_steps": true,
+      "final_loss": 3.2600841522216797
+    },
+    "long_120step_llama": {
+      "arch": "llama",
+      "timed_steps": 120,
+      "overlay_median_ms": 9386.3,
+      "sorcar_median_ms": 4416.6,
+      "step_speedup_median": 2.125,
+      "step_speedup_mean": 2.13,
+      "family_ratio": 2.961,
+      "loss_bit_identical_all_steps": true,
+      "final_loss": 2.549607515335083
+    },
+    "long_120step_gpt": {
+      "arch": "gpt",
+      "timed_steps": 120,
+      "overlay_median_ms": 9440.2,
+      "sorcar_median_ms": 4396.5,
+      "step_speedup_median": 2.147,
+      "step_speedup_mean": 2.166,
+      "family_ratio": 2.939,
+      "loss_bit_identical_all_steps": true,
+      "final_loss": 2.809257745742798
+    }
+  },
+  "family_problems": {
+    "fam1": {
+      "problem": "weighted_grad_sync_1",
+      "N": 12288
+    },
+    "fam2": {
+      "problem": "moe_coverage_1",
+      "N": 32768
+    },
+    "fam3": {
+      "problem": "block_norm_3",
+      "N": 4096
+    },
+    "fam4": {
+      "problem": "gnorm_feedback_1",
+      "N": 16384
+    },
+    "fam5": {
+      "problem": "grad_clip_1",
+      "N": 16384
+    },
+    "fam6": {
+      "problem": "rank1_update_1",
+      "N": 16384
+    },
+    "fam7": {
+      "problem": "banded_coupling_1",
+      "N": 10240
+    },
+    "fam8": {
+      "problem": "block_rotation_1",
+      "N": 12288
+    }
+  }
+}

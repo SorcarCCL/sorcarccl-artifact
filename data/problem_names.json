@@ -1,0 +1,322 @@
+[
+  {
+    "id": "F1-1",
+    "name": "weighted_grad_sync_1",
+    "family": "F1",
+    "family_name": "weighted per-shard gradient reduction",
+    "configuration": "6 blocks x 2048, rank window of 5 blocks",
+    "legacy_id": "r71_wdiag_b6_L5_w1_d8"
+  },
+  {
+    "id": "F1-2",
+    "name": "weighted_grad_sync_2",
+    "family": "F1",
+    "family_name": "weighted per-shard gradient reduction",
+    "configuration": "5 blocks x 2048, rank window of 3 blocks",
+    "legacy_id": "r71_wdiag_b5_L3_w1_d8"
+  },
+  {
+    "id": "F2-1",
+    "name": "moe_coverage_1",
+    "family": "F2",
+    "family_name": "MoE routing / expert-assignment coverage",
+    "configuration": "16 blocks x 2048, rank window of 5 blocks",
+    "legacy_id": "r60d_b16_L5_p2048_d8"
+  },
+  {
+    "id": "F2-2",
+    "name": "moe_coverage_2",
+    "family": "F2",
+    "family_name": "MoE routing / expert-assignment coverage",
+    "configuration": "10 blocks x 2048, rank window of 5 blocks",
+    "legacy_id": "r60d_b10_L5_p2048_d8"
+  },
+  {
+    "id": "F2-3",
+    "name": "moe_coverage_3",
+    "family": "F2",
+    "family_name": "MoE routing / expert-assignment coverage",
+    "configuration": "12 blocks x 2048, rank window of 5 blocks",
+    "legacy_id": "r60c_b12_L5_p2048_d8"
+  },
+  {
+    "id": "F2-4",
+    "name": "moe_coverage_4",
+    "family": "F2",
+    "family_name": "MoE routing / expert-assignment coverage",
+    "configuration": "13 blocks x 2048, rank window of 4 blocks",
+    "legacy_id": "r60d_b13_L4_p2048_d8"
+  },
+  {
+    "id": "F2-5",
+    "name": "moe_coverage_5",
+    "family": "F2",
+    "family_name": "MoE routing / expert-assignment coverage",
+    "configuration": "9 blocks x 256, rank window of 3 blocks",
+    "legacy_id": "r43_route_B9_d8_L3_count8"
+  },
+  {
+    "id": "F2-6",
+    "name": "moe_coverage_6",
+    "family": "F2",
+    "family_name": "MoE routing / expert-assignment coverage",
+    "configuration": "8 blocks x 256, rank window of 3 blocks",
+    "legacy_id": "r40_route_d8_L3_count8"
+  },
+  {
+    "id": "F2-7",
+    "name": "moe_coverage_7",
+    "family": "F2",
+    "family_name": "MoE routing / expert-assignment coverage",
+    "configuration": "8 blocks x 2048, rank window of 2 blocks",
+    "legacy_id": "r60c_b8_L2_p2048_d8"
+  },
+  {
+    "id": "F2-8",
+    "name": "moe_coverage_8",
+    "family": "F2",
+    "family_name": "MoE routing / expert-assignment coverage",
+    "configuration": "10 blocks x 2048, rank window of 4 blocks",
+    "legacy_id": "r60c_b10_L4_p2048_d8"
+  },
+  {
+    "id": "F2-9",
+    "name": "moe_coverage_9",
+    "family": "F2",
+    "family_name": "MoE routing / expert-assignment coverage",
+    "configuration": "5 blocks x 256, rank window of 2 blocks",
+    "legacy_id": "r60_b5_L2_d8"
+  },
+  {
+    "id": "F2-10",
+    "name": "moe_coverage_10",
+    "family": "F2",
+    "family_name": "MoE routing / expert-assignment coverage",
+    "configuration": "8 blocks x 256, rank window of 3 blocks, 6 all-reduces",
+    "legacy_id": "r40_route_d6_L3_count8"
+  },
+  {
+    "id": "F2-11",
+    "name": "moe_coverage_11",
+    "family": "F2",
+    "family_name": "MoE routing / expert-assignment coverage",
+    "configuration": "9 blocks x 2048, rank window of 3 blocks",
+    "legacy_id": "r60c_b9_L3_p2048_d8"
+  },
+  {
+    "id": "F3-1",
+    "name": "block_norm_1",
+    "family": "F3",
+    "family_name": "data-dependent per-block normalization",
+    "configuration": "8 blocks x 256, factor 1 + max(0, mean)",
+    "legacy_id": "r47_dd_relu_d8"
+  },
+  {
+    "id": "F3-2",
+    "name": "block_norm_2",
+    "family": "F3",
+    "family_name": "data-dependent per-block normalization",
+    "configuration": "8 blocks x 512, factor 1 + 3 mean(x^2)",
+    "legacy_id": "r61c_dd_meansq3_p512_d8"
+  },
+  {
+    "id": "F3-3",
+    "name": "block_norm_3",
+    "family": "F3",
+    "family_name": "data-dependent per-block normalization",
+    "configuration": "8 blocks x 512, factor 1 + mean(x^2)",
+    "legacy_id": "r61_dd_meansq_p512_d8"
+  },
+  {
+    "id": "F3-4",
+    "name": "block_norm_4",
+    "family": "F3",
+    "family_name": "data-dependent per-block normalization",
+    "configuration": "8 blocks x 768, factor 1 + 2 mean|x|",
+    "legacy_id": "r61b_dd_absmean2_p768_d8"
+  },
+  {
+    "id": "F3-5",
+    "name": "block_norm_5",
+    "family": "F3",
+    "family_name": "data-dependent per-block normalization",
+    "configuration": "8 blocks x 256, factor 1 + |mean|",
+    "legacy_id": "r47_dd_meanabs_d8"
+  },
+  {
+    "id": "F3-6",
+    "name": "block_norm_6",
+    "family": "F3",
+    "family_name": "data-dependent per-block normalization",
+    "configuration": "8 blocks x 512, factor 1 + mean|x|",
+    "legacy_id": "r61b_dd_absmean_p512_d8"
+  },
+  {
+    "id": "F4-1",
+    "name": "gnorm_feedback_1",
+    "family": "F4",
+    "family_name": "global-scalar coupling (grad-norm feedback)",
+    "configuration": "8 x 2048 elements, s + 0.02 sum(s)",
+    "legacy_id": "r63_gsum_b0p02_p2048_d8"
+  },
+  {
+    "id": "F4-2",
+    "name": "gnorm_feedback_2",
+    "family": "F4",
+    "family_name": "global-scalar coupling (grad-norm feedback)",
+    "configuration": "8 x 2048 elements, s + 1.0 mean(s)",
+    "legacy_id": "r63_gmean_b1p0_p2048_d8"
+  },
+  {
+    "id": "F5-1",
+    "name": "grad_clip_1",
+    "family": "F5",
+    "family_name": "multiplicative global-norm clipping",
+    "configuration": "8 x 2048 elements, beta = 0.6",
+    "legacy_id": "r65b_gnorm_b0p6_p2048_d8"
+  },
+  {
+    "id": "F5-2",
+    "name": "grad_clip_2",
+    "family": "F5",
+    "family_name": "multiplicative global-norm clipping",
+    "configuration": "8 x 2048 elements, beta = 0.8",
+    "legacy_id": "r65c_gnorm_b0p8_p2048_d8"
+  },
+  {
+    "id": "F5-3",
+    "name": "grad_clip_3",
+    "family": "F5",
+    "family_name": "multiplicative global-norm clipping",
+    "configuration": "8 x 2048 elements, beta = 2.0",
+    "legacy_id": "r65_gnorm_b2p0_p2048_d8"
+  },
+  {
+    "id": "F5-4",
+    "name": "grad_clip_4",
+    "family": "F5",
+    "family_name": "multiplicative global-norm clipping",
+    "configuration": "8 x 2048 elements, beta = 0.7",
+    "legacy_id": "r65b_gnorm_b0p7_p2048_d8"
+  },
+  {
+    "id": "F5-5",
+    "name": "grad_clip_5",
+    "family": "F5",
+    "family_name": "multiplicative global-norm clipping",
+    "configuration": "8 x 2048 elements, beta = 0.5",
+    "legacy_id": "r65_gnorm_b0p5_p2048_d8"
+  },
+  {
+    "id": "F5-6",
+    "name": "grad_clip_6",
+    "family": "F5",
+    "family_name": "multiplicative global-norm clipping",
+    "configuration": "8 x 1024 elements, beta = 0.5",
+    "legacy_id": "r65_gnorm_b0p5_p1024_d8"
+  },
+  {
+    "id": "F5-7",
+    "name": "grad_clip_7",
+    "family": "F5",
+    "family_name": "multiplicative global-norm clipping",
+    "configuration": "8 x 512 elements, beta = 0.5",
+    "legacy_id": "r65b_gnorm_b0p5_p512_d8"
+  },
+  {
+    "id": "F5-8",
+    "name": "grad_clip_8",
+    "family": "F5",
+    "family_name": "multiplicative global-norm clipping",
+    "configuration": "8 x 2048 elements, beta = 3.0",
+    "legacy_id": "r65b_gnorm_b3p0_p2048_d8"
+  },
+  {
+    "id": "F5-9",
+    "name": "grad_clip_9",
+    "family": "F5",
+    "family_name": "multiplicative global-norm clipping",
+    "configuration": "8 x 2048 elements, beta = 0.3",
+    "legacy_id": "r65b_gnorm_b0p3_p2048_d8"
+  },
+  {
+    "id": "F5-10",
+    "name": "grad_clip_10",
+    "family": "F5",
+    "family_name": "multiplicative global-norm clipping",
+    "configuration": "8 x 2048 elements, beta = 1.5",
+    "legacy_id": "r65b_gnorm_b1p5_p2048_d8"
+  },
+  {
+    "id": "F6-1",
+    "name": "rank1_update_1",
+    "family": "F6",
+    "family_name": "rank-1 (Sherman-Morrison) parameter coupling",
+    "configuration": "8 x 2048 elements, beta = 0.4",
+    "legacy_id": "r67b_vself_b0p4_p2048_d8"
+  },
+  {
+    "id": "F6-2",
+    "name": "rank1_update_2",
+    "family": "F6",
+    "family_name": "rank-1 (Sherman-Morrison) parameter coupling",
+    "configuration": "8 x 2048 elements, beta = 0.30",
+    "legacy_id": "r82_vself_b0p30_p2048_d8"
+  },
+  {
+    "id": "F6-3",
+    "name": "rank1_update_3",
+    "family": "F6",
+    "family_name": "rank-1 (Sherman-Morrison) parameter coupling",
+    "configuration": "8 x 2048 elements, beta = 0.35",
+    "legacy_id": "r79_vself_b0p35_p2048_d8"
+  },
+  {
+    "id": "F7-1",
+    "name": "banded_coupling_1",
+    "family": "F7",
+    "family_name": "banded / bidiagonal neighbor coupling",
+    "configuration": "5 blocks x 2048, diagonal window 5, off-diagonal window 2, weight set 1",
+    "legacy_id": "r72_bidiag_b5_Ld5_Lo2_w1_d8"
+  },
+  {
+    "id": "F7-2",
+    "name": "banded_coupling_2",
+    "family": "F7",
+    "family_name": "banded / bidiagonal neighbor coupling",
+    "configuration": "5 blocks x 2048, diagonal window 4, off-diagonal window 2, weight set 1",
+    "legacy_id": "r72_bidiag_b5_Ld4_Lo2_w1_d8"
+  },
+  {
+    "id": "F7-3",
+    "name": "banded_coupling_3",
+    "family": "F7",
+    "family_name": "banded / bidiagonal neighbor coupling",
+    "configuration": "5 blocks x 2048, diagonal window 4, off-diagonal window 2, weight set 2",
+    "legacy_id": "r72_bidiag_b5_Ld4_Lo2_w2_d8"
+  },
+  {
+    "id": "F7-4",
+    "name": "banded_coupling_4",
+    "family": "F7",
+    "family_name": "banded / bidiagonal neighbor coupling",
+    "configuration": "6 blocks x 2048, diagonal window 5, off-diagonal window 2, weight set 2",
+    "legacy_id": "r72_bidiag_b6_Ld5_Lo2_w2_d8"
+  },
+  {
+    "id": "F7-5",
+    "name": "banded_coupling_5",
+    "family": "F7",
+    "family_name": "banded / bidiagonal neighbor coupling",
+    "configuration": "5 blocks x 1024, diagonal window 4, off-diagonal window 2, weight set 3",
+    "legacy_id": "r72_bidiag_b5_Ld4_Lo2_w3_d8"
+  },
+  {
+    "id": "F8-1",
+    "name": "block_rotation_1",
+    "family": "F8",
+    "family_name": "block-structured permutation and scaling",
+    "configuration": "6 blocks x 2048, block permutation [3,2,1,0,5,4]",
+    "legacy_id": "r73_mono_b6_a5_L5_w4_d8"
+  }
+]

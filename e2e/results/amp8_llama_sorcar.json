@@ -1,0 +1,121 @@
+{
+    "arch": "llama",
+    "backend": "sorcar",
+    "ws": 224,
+    "tp": 32,
+    "dp": 7,
+    "layers": 48,
+    "nmb": 2,
+    "repeat": 224,
+    "cluster_params_b": 9.749008384,
+    "median_ms_per_step": 4443.895578384399,
+    "median_family_ms": 2502.067804336548,
+    "mean_ms_per_step": 4435.758447647095,
+    "mean_family_ms": 2492.225420475006,
+    "first_loss": 6.332242012023926,
+    "final_loss": 2.66078519821167,
+    "losses": [
+        6.332242012023926,
+        5.727787494659424,
+        7.086335182189941,
+        4.722860813140869,
+        6.2806010246276855,
+        5.302941799163818,
+        5.039329528808594,
+        4.299800872802734,
+        4.164645671844482,
+        3.92388916015625,
+        3.897732734680176,
+        3.7291688919067383,
+        3.5721728801727295,
+        3.3925940990448,
+        3.3224432468414307,
+        3.4044606685638428,
+        3.270836353302002,
+        2.9349002838134766,
+        3.1148245334625244,
+        2.931018352508545,
+        2.9361844062805176,
+        2.6457154750823975,
+        3.15745210647583,
+        2.9822194576263428,
+        2.66078519821167
+    ],
+    "family_monitors": [
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625,
+        -424605.90625
+    ],
+    "families": {
+        "fam1": {
+            "problem": "weighted_grad_sync_1",
+            "fn": "weighted_grad_sync_1_fn",
+            "file": "/home/ubuntu/trainium-collectives/warmrt/stage/fam1/weighted_grad_sync_1/sorcar.py",
+            "N": 12288
+        },
+        "fam2": {
+            "problem": "moe_coverage_1",
+            "fn": "moe_coverage_1_fn",
+            "file": "/home/ubuntu/trainium-collectives/warmrt/stage/fam2/moe_coverage_1/sorcar.py",
+            "N": 32768
+        },
+        "fam3": {
+            "problem": "block_norm_3",
+            "fn": "block_norm_3_fn",
+            "file": "/home/ubuntu/trainium-collectives/warmrt/stage/fam3/block_norm_3/sorcar.py",
+            "N": 4096
+        },
+        "fam4": {
+            "problem": "gnorm_feedback_1",
+            "fn": "gnorm_feedback_1_fn",
+            "file": "/home/ubuntu/trainium-collectives/warmrt/stage/fam4/gnorm_feedback_1/sorcar.py",
+            "N": 16384
+        },
+        "fam5": {
+            "problem": "grad_clip_1",
+            "fn": "grad_clip_1_fn",
+            "file": "/home/ubuntu/trainium-collectives/warmrt/stage/fam5/grad_clip_1/sorcar.py",
+            "N": 16384
+        },
+        "fam6": {
+            "problem": "rank1_update_1",
+            "fn": "rank1_update_1_fn",
+            "file": "/home/ubuntu/trainium-collectives/warmrt/stage/fam6/rank1_update_1/sorcar.py",
+            "N": 16384
+        },
+        "fam7": {
+            "problem": "banded_coupling_1",
+            "fn": "banded_coupling_1_fn",
+            "file": "/home/ubuntu/trainium-collectives/warmrt/stage/fam7/banded_coupling_1/sorcar.py",
+            "N": 10240
+        },
+        "fam8": {
+            "problem": "block_rotation_1",
+            "fn": "block_rotation_1_fn",
+            "file": "/home/ubuntu/trainium-collectives/warmrt/stage/fam8/block_rotation_1/sorcar.py",
+            "N": 12288
+        }
+    }
+}
